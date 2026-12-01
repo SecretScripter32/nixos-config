@@ -102,7 +102,8 @@
     yarn
     nodejs_27
     unzip
-    # development
+
+    # Development
 
     rustc
     cargo
@@ -111,6 +112,9 @@
     gnumake
     pkg-config
     cargo
+    rustfmt
+    rust-analyzer
+    clippy
 
     # Apps
 
