@@ -93,14 +93,24 @@
     wget
     curl
     fzf
-    gcc
-    gnumake
     ripgrep
     fd
     wl-clipboard
     tree-sitter
     jq
     nixfmt
+    yarn
+    nodejs_27
+    unzip
+    # development
+
+    rustc
+    cargo
+    go
+    gcc
+    gnumake
+    pkg-config
+    cargo
 
     # Apps
 
